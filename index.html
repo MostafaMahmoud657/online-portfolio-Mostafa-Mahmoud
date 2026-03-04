@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mostafa Mahmoud | Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <img src="./assets/uni-logo.png" alt="University Logo" class="brand__logo">
+        <span class="brand__text" data-i18n="portfolio">Portfolio</span>
+      </a>
+       
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" data-i18n="about_title">About</a>
+        <a href="#skills" data-i18n="skills_title">Skills</a>
+        <a href="#Internships" data-i18n="Internships_title">Internships</a>
+        <a href="#Achievements" data-i18n="Achievements_title">Achievements</a>
+        <a href="#contact" data-i18n="contact_title">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle dark mode">
+          🌙
+        </button>
+        <button id="langToggle" class="btn btn--ghost" type="button" aria-label="Switch language">
+          AR
+        </button>
+        <a class="btn" href="./assets/Mostafa Mahmoud (CV).pdf" target="_blank" rel="noopener" data-i18n="Download_cv">Download CV</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#about" class="mobileLink" data-i18n="about_title">About</a>
+        <a href="#skills" class="mobileLink" data-i18n="skills_title">Skills</a>
+        <a href="#projects" class="mobileLink" data-i18n="projects_title">Projects</a>
+        <a href="#Achievements" class="mobileLink" data-i18n="Achievements_title">Achievements</a>
+        <a href="#contact" class="mobileLink" data-i18n="contact_title">Contact</a>
+        <div class="mobileMenu__actions">
+          <button id="themeToggleMobile" class="btn btn--ghost" type="button">🌙</button>
+          <button id="langToggleMobile" class="btn btn--ghost" type="button">AR</button>
+          <a class="btn" href="./assets/cv.pdf" target="_blank" rel="noopener" data-i18n="Download_cv">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__grid">
+        
+
+        <div class="hero__content">
+          <p class="pill" data-i18n="hero_pill">Student Specializing in Travel and reservations systems</p>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero_hi">Hi, I'm</span>
+            <span class="hero__name" data-i18n="hero_name">Mostafa Mahmoud</span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero_subtitle">
+            Tourism Technology senior student | Cairo Airport Trainee (PR) | Certified in Amadeus, NDC, Airline Ticketing | Skilled in Marketing and Event Organization | 3rd Place - Ideal Student Competition (Tech Universities) .
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#projects" data-i18n="hero_btn_projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero_btn_contact">Contact Me</a>
+          </div>
+
+          <div class="hero__meta">
+            <span class="metaItem">📍 <span data-i18n="hero_location">Helwan, Cairo , Egypt</span></span>
+            <span class="metaItem">🎓 <span data-i18n="hero_degree">East Port Said University of Technology</span></span>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">
+              <!-- Replace with your photo: assets/profile.jpg -->
+              <img src="./assets/profile (1).jpeg" alt="" />
+            </div>
+            <div class="profile__info">
+              <h2 class="profile__name" data-i18n="hero_name">Mostafa Mahmoud</h2>
+              <p class="profile__role" data-i18n="profile_role">Ticketing and Reservations Agent</p>
+              <div class="profile__links">
+                <a href="https://eg.linkedin.com/in/mostafa-mahmoud74" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="algoosead@gmail.com">Email</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">3</div>
+              <div class="stat__label" data-i18n="stat_projects">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">54</div>
+              <div class="stat__label" data-i18n="stat_certificates">Certificates</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">27</div>
+              <div class="stat__label" data-i18n="stat_internships">Internships</div>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="about_title">About Me</h2>
+          <p class="muted" data-i18n="about_subtitle"></p>
+        </div>
+
+        <div class="card">
+          <p data-i18n="about_text">
+            Tourism Technology senior student graduating with an "Excellent" GPA. Practical training in airport operations (Cairo Airport - PR) and airline reservations (Amadeus system & Wonder Tourism). Certified in Project Management (PMI), HR basics, and CS50  An active member of multiple volunteer organizations DIU, South Shabab Masr with strong organizational skills from participating in events like the Financial Inclusion Summit and the Future Leaders Camp. Seeking an entry level role in travel and aviation.
+          </p>
+
+          <div class="grid2">
+            <div>
+              <h3 class="h3" data-i18n="about_highlights">Highlights</h3>
+              <ul class="list">
+                <li data-i18n="hl1">Participated in practical training in ship operation and maintenance</li>
+                <li data-i18n="hl2">Familiar with marine engines and onboard systems</li>
+                <li data-i18n="hl3">Committed to safety procedures and teamwork in marine environments</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="h3" data-i18n="about_education">Education</h3>
+              <ul class="list">
+                <li><strong data-i18n="edu1">East Port Said University of Technology</strong> — <span data-i18n="edu1b">Tourism and Travel service Technology program</span></li>
+                <li data-i18n="edu2">Expected Graduation: 2026</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="skills_title">Skills</h2>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Amadeus</span>
+          <span class="chip">NDC</span>
+          <span class="chip">Organizar</span>
+          <span class="chip">project Management(PMI)</span>
+          <span class="chip">Marketing</span>
+          <span class="chip">front End</span>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tech">Technical</h3>
+            <ul class="list">
+              <li>Amadeus</li>
+              <li>NdC(NEW Destribution Cability) </li>
+              <li>Social media Specializing</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tools">Tools</h3>
+            <ul class="list">
+              <li>NDC</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_soft">Soft Skills</h3>
+            <ul class="list">
+              <li data-i18n="soft1">Team Leadership</li>
+              <li data-i18n="soft2">public Relation</li>
+              <li data-i18n="soft3">Event organization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internships -->
+    <section id="Internships" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="Internships_title">Internships</h2>
+        </div>
+
+        <div class="grid3">
+          <!-- Project Card -->
+          <article class="Internships card">
+            <div class="Internships__thumb">
+              <img src="./assets/PR .jpg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">Public Relations in Cairo International Airport(CAI)</h3>
+            <p class="muted" data-i18n="p1_desc">Professional Training in Communication, Visitor Assistance and International Guest Relations</p>
+            <div class="Internships__tags">
+              <span class="tag">PR</span> <span class="tag">CAI</span>
+            </div>
+            
+          </article>
+
+          <article class="Internships card">
+            <div class="Internships__thumb">
+              <img src="./assets/AVATION.jpg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">Labor Market Qualification Program in Ministry of Civil Aviation</h3>
+            <p class="muted" data-i18n="p2_desc">Professional Internship in Communication, Customer Service, Marketing and Interview Skills Development</p>
+            <div class="Internships__tags">
+            <span class="tag">Ministry of Civil Aviation</span> <span class="tag">CRM</span>
+            </div>
+            
+
+          </article>
+
+          <article class="Internships card">
+            <div class="project__thumb">
+              <img src="./assets/TRA.jpeg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">Work Skills Training Program in Ministry of Youth and Sports</h3>
+            <p class="muted" data-i18n="p3_desc">Professional Development Program Focused on Communication, Leadership, Teamwork and Preparing Youth for the Labor Market Excellence</p>
+            <div class="project__tags">
+              <span class="tag">Communication</span><span class="tag">Leadership</span>
+            </div>
+            
+          </article>
+
+          <article class="Internships card">
+            <div class="project__thumb">
+              <img src="./assets/wander2.jpg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">Airline Ticket Booking System in Wonder Travel</h3>
+            <p class="muted" data-i18n="p4_desc">Internship Experience in Galileo System, Flight Reservations and Travel Operations Management</p>
+            <div class="project__tags">
+              <span class="tag">Galileo System</span><span class="tag">Flight Reservations</span>
+            </div>
+            
+          </article>
+
+ </article>
+
+          <article class="Internships card">
+            <div class="project__thumb">
+              <img src="./assets/dar.jpeg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">NDC system in Dar EL Rafeeden Travel</h3>
+            <p class="muted" data-i18n="p5_desc">Internship Experience in NDC, Flight Reservations and Travel Operations Management</p>
+            <div class="project__tags">
+              <span class="tag">NDC</span><span class="tag">Flight Reservations</span>
+            </div>
+            
+          </article>
+
+          <article class="Internships card">
+            <div class="project__thumb">
+              <img src="./assets/vodavon.jpeg" alt="Internships screenshot placeholder" />
+            </div>
+            <h3 class="h3">Communications Ambassadors Program</h3>
+            <p class="muted" data-i18n="p6_desc">Participation in a National Cybersecurity and Digital Literacy Program under the Patronage of Ashraf Sobhy and Amr Talaat, in Cooperation with National Telecommunications Regulatory Authority and Vodafone Egypt, Supporting Egypt’s Vision 2030</p>
+            <div class="project__tags">
+              <span class="tag">Cybersecurity</span><span class="tag">National Telecommunications Regulatory Authority</span>
+            </div>
+            
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+<!-- Achievements -->
+    <section id="Achievements" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="projects_title">Achievements</h2>
+        </div>
+
+        <div class="grid3">
+          <!-- Achievements Card -->
+          <article class="Achievements card">
+            <div class="Achievements__thumb">
+              <img src="./assets/Ideal Student.jpeg" alt="Achievements screenshot placeholder" />
+            </div>
+            <h3 class="h3">Third Place – Ideal Student Competition (Technological Universities of Egypt)</h3>
+            <p class="muted" data-i18n="p7_desc">Awarded Third Place at the First Technological Universities Youth Week Camp, Competing in Language, General Knowledge, Activities & Personal Presentation Assessments</p>
+            <div class="Achievements__tags">
+              <span class="tag">Ideal Student </span><span class="tag"> Universities</span>
+            </div>
+            
+          </article>
+
+          <article class="Achievements card">
+            <div class="Achievements__thumb">
+              <img src="./assets/ideal student.jpg" alt="Achievements screenshot placeholder" />
+            </div>
+            <h3 class="h3">First Place – Ideal Student – EPT University Level </h3>
+            <p class="muted" data-i18n="p8_desc">Awarded first rank among all university students for outstanding academic excellence, leadership, and extracurricular involvement.</p>
+            <div class="Achievements__tags">
+              <span class="tag">Ideal Student </span><span class="tag"> University</span>
+            </div>
+            
+          </article>
+
+          <article class="Achievements card">
+            <div class="Achievements__thumb">
+              <img src="./assets/SINAWY.jpeg" alt="Achievements screenshot placeholder" />
+            </div>
+            <h3 class="h3">Sinawy Initiative</h3>
+            <p class="muted" data-i18n="p9_desc">A community-driven initiative focused on empowering and supporting the Sinai community through impactful social and developmental activities.</p>
+            <div class="Achievements__tags">
+              <span class="tag">sinawy </span><span class="tag">community </span>
+            </div>
+            
+          </article>
+        </div>
+      </div>
+    </section>
+
+ 
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="contact_title">Contact</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="h3" data-i18n="contact_quick">Quick Links</h3>
+            <div class="contactLinks">
+              <a class="btn" href="algoosead@gmail.com">Email</a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/mostafa-mahmoud74/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+
+          </div>
+
+          <form class="card form" id="contactForm">
+            <label>
+              <span data-i18n="form_name">Your name</span>
+              <input required name="name" type="text" placeholder="Name" />
+            </label>
+
+            <label>
+              <span data-i18n="form_email">Your email</span>
+              <input required name="email" type="email" placeholder="you@example.com" />
+            </label>
+
+            <label>
+              <span data-i18n="form_message">Message</span>
+              <textarea required name="message" rows="5" placeholder="Write your message..."></textarea>
+            </label>
+
+            <button class="btn" type="submit" data-i18n="form_send">Send</button>
+            
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> <span class="footerName">Mostafa Mahmoud</span></span>
+        <a href="#home" class="toTop" data-i18n="back_to_top">Back to top ↑</a>
+      </div>
+    </footer>
+  </main>
+
+    <script src="./script.js"></script> 
+</body>
+</html>
